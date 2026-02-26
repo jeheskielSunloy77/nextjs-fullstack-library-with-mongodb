@@ -9,10 +9,10 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "axios": "^0.27.2",
+    "axios": "^0.30.3",
     "dotenv": "^16.0.1",
-    "mongoose": "^6.3.5",
-    "next": "12.1.6",
+    "mongoose": "^6.13.6",
+    "next": "16.1.6",
     "react": "18.1.0",
     "react-dom": "18.1.0"
   },
